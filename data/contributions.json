@@ -2,12 +2,6 @@
   "days": [
     {
       "count": 0,
-      "date": "2025-11-30",
-      "description": null,
-      "level": 0
-    },
-    {
-      "count": 0,
       "date": "2025-12-07",
       "description": null,
       "level": 0
@@ -320,9 +314,9 @@
     },
     {
       "count": 0,
-      "date": "2025-12-01",
+      "date": "2026-12-06",
       "description": null,
-      "level": 0
+      "level": 2
     },
     {
       "count": 0,
@@ -638,12 +632,6 @@
     },
     {
       "count": 0,
-      "date": "2025-12-02",
-      "description": null,
-      "level": 0
-    },
-    {
-      "count": 0,
       "date": "2025-12-09",
       "description": null,
       "level": 0
@@ -953,12 +941,6 @@
       "date": "2026-12-01",
       "description": null,
       "level": 2
-    },
-    {
-      "count": 0,
-      "date": "2025-12-03",
-      "description": null,
-      "level": 0
     },
     {
       "count": 0,
@@ -1274,12 +1256,6 @@
     },
     {
       "count": 0,
-      "date": "2025-12-04",
-      "description": null,
-      "level": 0
-    },
-    {
-      "count": 0,
       "date": "2025-12-11",
       "description": null,
       "level": 0
@@ -1589,12 +1565,6 @@
       "date": "2026-12-03",
       "description": null,
       "level": 4
-    },
-    {
-      "count": 0,
-      "date": "2025-12-05",
-      "description": null,
-      "level": 0
     },
     {
       "count": 0,
@@ -1910,12 +1880,6 @@
     },
     {
       "count": 0,
-      "date": "2025-12-06",
-      "description": null,
-      "level": 0
-    },
-    {
-      "count": 0,
       "date": "2025-12-13",
       "description": null,
       "level": 0
@@ -2224,11 +2188,11 @@
       "count": 0,
       "date": "2026-12-05",
       "description": null,
-      "level": 3
+      "level": 4
     }
   ],
-  "fetched_at": "2026-12-05T10:50:05.448789+00:00",
+  "fetched_at": "2026-12-06T10:29:24.565439+00:00",
   "source_url": "https://github.com/users/Rishit-07/contributions",
-  "total_contributions": 1399,
+  "total_contributions": 1427,
   "username": "Rishit-07"
 }
